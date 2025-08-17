@@ -1,0 +1,2 @@
+s5 ="Blockchain"
+print(s5[1:4])
